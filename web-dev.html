@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development // Precision IT</title>
+    <meta name="description" content="Business websites and app frontends: performance-first builds, secure defaults, and clean operator-grade delivery.">
+    <link rel="canonical" href="https://jrclary90.github.io/precision-it/web-dev.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body class="p-4 md:p-12" data-intro="1">
+    <div id="scanline-layer"></div>
+    <div id="cursor-glow"></div>
+
+    <nav class="max-w-6xl mx-auto flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-10 tracking-[0.14em] sm:tracking-[0.18em] font-semibold mb-12">
+        <a href="index.html" class="nav-link">[ ROOT ]</a>
+        <span class="nav-crumb">[ WEB_DEV ]</span>
+        <a href="refactor.html" class="nav-link">[ REFACTOR ]</a>
+        <a href="hardware.html" class="nav-link">[ HARDWARE ]</a>
+        <a href="showcase.html" class="nav-link">[ SHOWCASE ]</a>
+    </nav>
+
+    <header class="max-w-4xl mx-auto text-center relative z-10 mb-14">
+        <h1 id="matrix-title" class="text-3xl md:text-4xl font-bold text-emerald-500 mb-3 tracking-[0.14em]">WEB ENGINEERING</h1>
+        <div class="flicker-text text-xs font-semibold tracking-[0.2em]">[ DIRECTORY: /VAR/WWW/SOLUTIONS ]</div>
+    </header>
+
+    <main class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 relative z-10 mb-14">
+        <div class="terminal-border p-8 bg-black rounded">
+            <h2 class="text-emerald-400 font-bold mb-6 border-b border-emerald-900 pb-2 text-sm">SERVICE_STACK</h2>
+            <div class="space-y-6">
+                <div><div class="spec-label">Delivery_Stack</div><div class="text-sm text-gray-300 mt-1">TailwindCSS // JavaScript // Python // SQLite3</div></div>
+                <div><div class="spec-label">Security_Hardening</div><div class="text-sm text-gray-300 mt-1">Sanitized inputs, HTTPS enforcement, header protection.</div></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <div class="matrix-cell"><div class="spec-label">E-Commerce</div><div class="text-[10px] text-emerald-700 mt-2">Stripe integration for secure payments.</div></div>
+            <div class="matrix-cell"><div class="spec-label">SEO_Indexing</div><div class="text-[10px] text-emerald-700 mt-2">Schema markup and semantic HTML.</div></div>
+            <div class="matrix-cell"><div class="spec-label">Analytics</div><div class="text-[10px] text-emerald-700 mt-2">Privacy-first traffic monitoring.</div></div>
+            <div class="matrix-cell"><div class="spec-label">CMS</div><div class="text-[10px] text-emerald-700 mt-2">Custom-built admin panels.</div></div>
+        </div>
+    </main>
+
+    <section class="max-w-5xl mx-auto mb-16 grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+        
+        <div class="terminal-border p-6 bg-black rounded">
+            <h3 class="spec-label mb-4 text-emerald-500">Service_Vitals</h3>
+            <div class="space-y-4">
+                <div>
+                    <div class="flex justify-between text-[10px] mb-1 text-gray-500"><span>SEO_INDEX</span><span class="text-emerald-400">98%</span></div>
+                    <div class="w-full bg-emerald-900/20 h-1"><div class="bg-emerald-500 h-full w-[98%] shadow-[0_0_8px_#10b981]"></div></div>
+                </div>
+                <div>
+                    <div class="flex justify-between text-[10px] mb-1 text-gray-500"><span>LCP_PERF</span><span class="text-emerald-400">100%</span></div>
+                    <div class="w-full bg-emerald-900/20 h-1"><div class="bg-emerald-500 h-full w-full shadow-[0_0_8px_#10b981]"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="terminal-border p-4 bg-black rounded font-mono text-[9px] min-h-[140px]">
+            <div class="text-emerald-900 mb-2 border-b border-emerald-900 flex justify-between">
+                <span>PING_SERVICE</span><span class="animate-pulse">● LIVE</span>
+            </div>
+            <div id="ping-output" data-mode="ping" data-host="nodes.va.us" data-min="0.02" data-max="0.07" data-interval-ms="2500" class="text-emerald-700 leading-tight">INITIALIZING...</div>
+        </div>
+
+        <div class="terminal-border p-6 bg-black rounded">
+            <h3 class="spec-label mb-4 text-emerald-500">UI_Controls</h3>
+            <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-gray-400">CHAOS_ENGINE</span>
+                    <button id="toggle-chaos" class="border border-emerald-900 px-2 py-1 text-[9px] text-emerald-500 hover:bg-emerald-500 hover:text-black transition-all">ENABLED</button>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-gray-400">SCANLINES</span>
+                    <button id="toggle-scan" class="border border-emerald-900 px-2 py-1 text-[9px] text-emerald-500 hover:bg-emerald-500 hover:text-black transition-all">ENABLED</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto mb-16 relative z-10">
+        <div class="terminal-border p-8 bg-black rounded">
+            <div class="spec-label mb-3 text-emerald-500">Next_Step</div>
+            <h2 class="text-lg font-semibold text-gray-200 mb-3">Want a fast launch with secure defaults?</h2>
+            <p class="text-sm text-gray-400 mb-6">Send your target URL (or idea), preferred stack, and timeline. I’ll respond with a scope and execution plan.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="matrix-cell">
+                    <div class="spec-label">Outcome_01</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Performance-first build (LCP, image strategy, caching).</div>
+                </div>
+                <div class="matrix-cell">
+                    <div class="spec-label">Outcome_02</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Security baseline (headers, input hygiene, deploy hardening).</div>
+                </div>
+                <div class="matrix-cell">
+                    <div class="spec-label">Outcome_03</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Clean handoff (repo, deploy notes, docs-ready output).</div>
+                </div>
+            </div>
+            <a href="index.html#contact" class="inline-block border border-emerald-500 px-5 py-3 text-[10px] tracking-[0.16em] font-semibold text-emerald-400 hover:bg-emerald-500 hover:text-black transition-all">OPEN_SECURE_CHANNEL</a>
+        </div>
+    </section>
+
+    <footer class="text-center mt-16 text-[10px] text-gray-500 tracking-[0.2em] pb-8 z-10 relative">
+        &copy; 2026 // Distributed Technical Solutions // Virginia
+    </footer>
+</body>
+</html>

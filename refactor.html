@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Refactor // Precision IT</title>
+    <meta name="description" content="Modernization sprints for aging stacks: reliability, performance, maintainability, and safer deployments.">
+    <link rel="canonical" href="https://jrclary90.github.io/precision-it/refactor.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body class="p-4 md:p-12" data-intro="1">
+    <div id="scanline-layer"></div>
+    <div id="cursor-glow"></div>
+
+    <nav class="max-w-6xl mx-auto flex flex-wrap justify-center gap-4 sm:gap-6 md:gap-10 tracking-[0.14em] sm:tracking-[0.18em] font-semibold mb-12">
+        <a href="index.html" class="nav-link">[ ROOT ]</a>
+        <a href="web-dev.html" class="nav-link">[ WEB_DEV ]</a>
+        <span class="nav-crumb">[ REFACTOR ]</span>
+        <a href="hardware.html" class="nav-link">[ HARDWARE ]</a>
+        <a href="showcase.html" class="nav-link">[ SHOWCASE ]</a>
+    </nav>
+
+    <header class="max-w-4xl mx-auto text-center relative z-10 mb-14">
+        <h1 id="matrix-title" class="text-3xl md:text-4xl font-bold text-emerald-500 mb-3 tracking-[0.14em]">LEGACY REFACTOR</h1>
+        <div class="flicker-text text-xs font-semibold tracking-[0.2em]">[ DIRECTORY: /VAR/APP/MODERNIZE ]</div>
+    </header>
+
+    <main class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 relative z-10 mb-14">
+        <div class="terminal-border p-8 bg-black rounded">
+            <h2 class="text-emerald-400 font-bold mb-6 border-b border-emerald-900 pb-2 text-sm">REFRESH_PIPELINE</h2>
+            <div class="space-y-6">
+                <div><div class="spec-label">Codebase_Audit</div><div class="text-sm text-gray-300 mt-1">Dependency review, dead code detection, and architecture risk mapping.</div></div>
+                <div><div class="spec-label">Performance_Fixes</div><div class="text-sm text-gray-300 mt-1">Bundle reduction, cache strategy, and query optimization for faster loads.</div></div>
+                <div><div class="spec-label">Security_Upgrades</div><div class="text-sm text-gray-300 mt-1">Library patching, secret hygiene, and baseline hardening.</div></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+            <div class="matrix-cell"><div class="spec-label">Tech_Debt</div><div class="text-[10px] text-emerald-700 mt-2">Prioritized backlog with clear impact scoring.</div></div>
+            <div class="matrix-cell"><div class="spec-label">CI_Stability</div><div class="text-[10px] text-emerald-700 mt-2">Build reliability and test runtime improvements.</div></div>
+            <div class="matrix-cell"><div class="spec-label">API_Cleanup</div><div class="text-[10px] text-emerald-700 mt-2">Versioned contracts and safer request handling.</div></div>
+            <div class="matrix-cell"><div class="spec-label">Observability</div><div class="text-[10px] text-emerald-700 mt-2">Actionable logs and metrics to catch regressions.</div></div>
+        </div>
+    </main>
+
+    <section class="max-w-5xl mx-auto mb-16 grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
+        <div class="terminal-border p-6 bg-black rounded">
+            <h3 class="spec-label mb-4 text-emerald-500">Refactor_Vitals</h3>
+            <div class="space-y-4">
+                <div>
+                    <div class="flex justify-between text-[10px] mb-1 text-gray-500"><span>TECH_DEBT_REDUCED</span><span class="text-emerald-400">74%</span></div>
+                    <div class="w-full bg-emerald-900/20 h-1"><div class="bg-emerald-500 h-full w-[74%] shadow-[0_0_8px_#10b981]"></div></div>
+                </div>
+                <div>
+                    <div class="flex justify-between text-[10px] mb-1 text-gray-500"><span>BUILD_STABILITY</span><span class="text-emerald-400">99%</span></div>
+                    <div class="w-full bg-emerald-900/20 h-1"><div class="bg-emerald-500 h-full w-[99%] shadow-[0_0_8px_#10b981]"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="terminal-border p-4 bg-black rounded font-mono text-[9px] min-h-[140px]">
+            <div class="text-emerald-900 mb-2 border-b border-emerald-900 flex justify-between">
+                <span>BUILD_MONITOR</span><span class="animate-pulse">● LIVE</span>
+            </div>
+            <div id="ping-output" data-mode="build" data-interval-ms="2500" class="text-emerald-700 leading-tight">INITIALIZING...</div>
+        </div>
+
+        <div class="terminal-border p-6 bg-black rounded">
+            <h3 class="spec-label mb-4 text-emerald-500">UI_Controls</h3>
+            <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-gray-400">CHAOS_ENGINE</span>
+                    <button id="toggle-chaos" class="border border-emerald-900 px-2 py-1 text-[9px] text-emerald-500 hover:bg-emerald-500 hover:text-black transition-all">ENABLED</button>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-[10px] text-gray-400">SCANLINES</span>
+                    <button id="toggle-scan" class="border border-emerald-900 px-2 py-1 text-[9px] text-emerald-500 hover:bg-emerald-500 hover:text-black transition-all">ENABLED</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto mb-16 relative z-10">
+        <div class="terminal-border p-8 bg-black rounded">
+            <div class="spec-label mb-3 text-emerald-500">Engagement_Protocol</div>
+            <h2 class="text-lg font-semibold text-gray-200 mb-3">Turn legacy friction into a stable, maintainable system.</h2>
+            <p class="text-sm text-gray-400 mb-6">If you share repo access details and current pain points, I’ll propose a sprint scope (impact-first) and risk plan.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="matrix-cell">
+                    <div class="spec-label">Deliverable_01</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Audit + prioritized backlog with impact scoring.</div>
+                </div>
+                <div class="matrix-cell">
+                    <div class="spec-label">Deliverable_02</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Performance wins (bundle, caching, query / API cleanup).</div>
+                </div>
+                <div class="matrix-cell">
+                    <div class="spec-label">Deliverable_03</div>
+                    <div class="text-[11px] text-emerald-700 mt-2">Hardening + reliability (patching, CI stability, guardrails).</div>
+                </div>
+            </div>
+            <a href="index.html#contact" class="inline-block border border-emerald-500 px-5 py-3 text-[10px] tracking-[0.16em] font-semibold text-emerald-400 hover:bg-emerald-500 hover:text-black transition-all">REQUEST_REFACTOR_SCOPE</a>
+        </div>
+    </section>
+
+    <footer class="text-center mt-16 text-[10px] text-gray-500 tracking-[0.2em] pb-8 z-10 relative">
+        &copy; 2026 // Distributed Technical Solutions // Virginia
+    </footer>
+</body>
+</html>
